@@ -1,0 +1,20 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sun rays -->
+  <g opacity="0.9">
+    <path d="M16 4V6" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M16 26V28" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M26 16H28" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M4 16H6" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M24 8L22.5 9.5" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M9.5 22.5L8 24" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M24 24L22.5 22.5" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M9.5 9.5L8 8" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Sun circle -->
+  <circle cx="16" cy="14" r="5" fill="#FCD34D"/>
+  
+  <!-- Cloud -->
+  <path d="M22 16C22 16 22 16 22 16C23.6569 16 25 17.3431 25 19C25 20.6569 23.6569 22 22 22H12C10.3431 22 9 20.6569 9 19C9 17.3431 10.3431 16 12 16C12 16 12 16 12 16C12 13.2386 14.2386 11 17 11C19.7614 11 22 13.2386 22 16Z" fill="#E0E7FF"/>
+  <path d="M22 16C22 16 22 16 22 16C23.6569 16 25 17.3431 25 19C25 20.6569 23.6569 22 22 22H12C10.3431 22 9 20.6569 9 19C9 17.3431 10.3431 16 12 16C12 16 12 16 12 16C12 13.2386 14.2386 11 17 11C19.7614 11 22 13.2386 22 16" stroke="#C7D2FE" stroke-width="1" stroke-linecap="round"/>
+</svg>
